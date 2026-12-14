@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use AERes in your research, please cite the paper below."
+title: "AERes: Attention-Enhanced Reservoir Computing"
+type: software
+license: MIT
+repository-code: "https://github.com/fekoester/AERes"
+authors:
+  - family-names: "Köster"
+    given-names: "Felix"
+keywords:
+  - reservoir computing
+  - echo state network
+  - attention
+  - time series forecasting
+  - chaos
+preferred-citation:
+  type: article
+  title: "Attention-Enhanced Reservoir Computing"
+  authors:
+    - family-names: "Köster"
+      given-names: "Felix"
+    - family-names: "Kanno"
+      given-names: "Kazutaka"
+    - family-names: "Ohkubo"
+      given-names: "Jun"
+    - family-names: "Uchida"
+      given-names: "Atsushi"
+  journal: "arXiv preprint arXiv:2312.16503"
+  year: 2023
+  url: "https://arxiv.org/abs/2312.16503"

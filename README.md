@@ -1,8 +1,19 @@
 # AERes — Attention-Enhanced Reservoir Computing
 
+**Echo state networks with an attention readout whose weights depend on the reservoir state: small reservoirs, much longer chaotic forecasts.**
+
 [![tests](https://github.com/fekoester/AERes/actions/workflows/tests.yml/badge.svg)](https://github.com/fekoester/AERes/actions/workflows/tests.yml)
 [![arXiv](https://img.shields.io/badge/arXiv-2312.16503-b31b1b.svg)](https://arxiv.org/abs/2312.16503)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
+[![PyTorch 2.x](https://img.shields.io/badge/PyTorch-2.x-ee4c2c.svg)](https://pytorch.org)
+
+<p align="center">
+  <img src="benchmarks/results/benchmark.png" width="720" alt="Ridge vs. attention readouts on Lorenz-63 and Rössler">
+  <br>
+  <em>Same reservoir, three readouts, 3 seeds. With 25–50 nodes the attention readout (red) cuts the one-step error 2–5× and
+  keeps closed-loop forecasts valid 2–10× longer than the classic ridge readout (blue). Details in <a href="#benchmark-results">Benchmark results</a>.</em>
+</p>
 
 AERes is a small PyTorch library for experimenting with the **attention-enhanced reservoir** architecture from
 [*Attention-Enhanced Reservoir Computing*](https://arxiv.org/abs/2312.16503). A classic reservoir uses a fixed linear readout.
@@ -125,7 +136,7 @@ How the readouts compare when they share the same reservoir. Lorenz-63 and Röss
 Ridge's α is selected on a validation split. AER trains for 150 epochs; node-trajectory attention (window 16) trains for 20.
 The valid prediction time (VPT) is the closed-loop forecast horizon before the normalized error exceeds 0.4, averaged over 5 start points.
 
-![benchmark](benchmarks/results/benchmark.png)
+(The figure at the top of this page plots these runs.)
 
 | system | nodes | ridge NRMSE | AER NRMSE | ridge VPT (Λt) | AER VPT (Λt) |
 |---|---:|---:|---:|---:|---:|
@@ -180,6 +191,14 @@ If you use AERes in your research, please cite:
 }
 ```
 
-## License
+## Related projects
 
-MIT (see [LICENSE](LICENSE)).
+- [ASAERC](https://github.com/fekoester/ASAERC): attention readouts for a 2D PDE (physical) reservoir that also learn where to sample the field.
+- [LAERC](https://github.com/fekoester/LAERC): layered attention-enhanced reservoirs as a GPT-2-tokenized language model.
+- [Shakespeare_Res](https://github.com/fekoester/Shakespeare_Res): reservoirs vs. attention-enhanced reservoirs vs. transformers on character-level text (Phys. Rev. Applied 2026).
+- [EchoMario](https://github.com/fekoester/EchoMario): a frozen reservoir with a trained linear readout plays a platformer.
+- [MC_calc](https://github.com/fekoester/MC_calc): nonlinear memory capacity (information processing capacity) of any reservoir.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
