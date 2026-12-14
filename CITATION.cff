@@ -7,6 +7,7 @@ repository-code: "https://github.com/fekoester/AERes"
 authors:
   - family-names: "Köster"
     given-names: "Felix"
+    orcid: "https://orcid.org/0000-0002-3577-3690"
 keywords:
   - reservoir computing
   - echo state network
@@ -19,6 +20,7 @@ preferred-citation:
   authors:
     - family-names: "Köster"
       given-names: "Felix"
+      orcid: "https://orcid.org/0000-0002-3577-3690"
     - family-names: "Kanno"
       given-names: "Kazutaka"
     - family-names: "Ohkubo"
